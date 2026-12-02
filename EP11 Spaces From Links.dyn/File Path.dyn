@@ -1,0 +1,327 @@
+{
+  "Uuid": "362288ce-90e8-4a09-91c4-a0c047ba07db",
+  "IsCustomNode": false,
+  "Description": "",
+  "Name": "File Path",
+  "ElementResolver": {
+    "ResolutionMap": {}
+  },
+  "Inputs": [],
+  "Outputs": [],
+  "Nodes": [
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "NodeType": "FunctionNode",
+      "FunctionSignature": "Revit.Elements.ImportInstance.Path",
+      "Id": "631f1b96153d4360ab0a70280dc8bbaf",
+      "Inputs": [
+        {
+          "Id": "7b36b201d3f5440296d3dd14b1a5aa4b",
+          "Name": "importInstance",
+          "Description": "Revit.Elements.ImportInstance",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "4bc0c4df098c4cc2a0e9d7b7c86f751e",
+          "Name": "string",
+          "Description": "string",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Auto",
+      "Description": "Gets file path of the sat file that represents the geometry of the specified ImportInstance Element\n\nImportInstance.Path: string"
+    },
+    {
+      "ConcreteType": "DSRevitNodesUI.FamilyInstanceParameters, DSRevitNodesUI",
+      "SelectedIndex": -1,
+      "SelectedString": "",
+      "NodeType": "ExtensionNode",
+      "Id": "ad889399852445dfac9d5ba5d4fd49e2",
+      "Inputs": [
+        {
+          "Id": "2833669133974eae99b619f7908cb992",
+          "Name": "f",
+          "Description": "Family Type or Instance",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "1229bbb9967e4a669111b20e438bf18f",
+          "Name": "Parameter",
+          "Description": "The selected Parameter",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Given a Family Instance or Type allows the user to select a parameter as a string."
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "NodeType": "FunctionNode",
+      "FunctionSignature": "Revit.Application.Document.FilePath",
+      "Id": "aa164c4a34f5473eb1bb5d7b2b3b14e7",
+      "Inputs": [
+        {
+          "Id": "641aaf0288b24ae2a35a9bdf112eaa95",
+          "Name": "document",
+          "Description": "Revit.Application.Document",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "4db87238b9bf4343b4ee34306c0d3e2f",
+          "Name": "string",
+          "Description": "string",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Auto",
+      "Description": "The full path of the Document.\n\nDocument.FilePath: string"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "NodeType": "FunctionNode",
+      "FunctionSignature": "Revit.Application.Document.Current",
+      "Id": "9e958a4c34b94298a63998305de00089",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "8046ccd5b1a1400a89b692b2ecca726c",
+          "Name": "Document",
+          "Description": "Document",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Auto",
+      "Description": "Get the current document\n\nDocument.Current: Document"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "NodeType": "FunctionNode",
+      "FunctionSignature": "Revit.Application.Document.IsCloudPath",
+      "Id": "7b1a8b0b1a784aa2a1de270db89a47e9",
+      "Inputs": [
+        {
+          "Id": "9dfb937bdf2248358d806610d56e36fc",
+          "Name": "document",
+          "Description": "Revit.Application.Document",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "d9494f81ec2b49adacacb8ae2f810790",
+          "Name": "bool",
+          "Description": "bool",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Auto",
+      "Description": "Whether the Worksharing path represents a path on an Autodesk server such as BIM360.\n\nDocument.IsCloudPath: bool"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "NodeType": "FunctionNode",
+      "FunctionSignature": "Revit.Application.Document.WorksharingPath",
+      "Id": "9f03e365efb44081a18fdd92d7ece247",
+      "Inputs": [
+        {
+          "Id": "05c9ff6f6955483583193fa8f6d3435a",
+          "Name": "document",
+          "Description": "Revit.Application.Document",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "7b44d1ad3e5a4eb69f629934fe4a6ecd",
+          "Name": "string",
+          "Description": "string",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Auto",
+      "Description": "Gets the worksharing path of the current document\n\nDocument.WorksharingPath: string"
+    }
+  ],
+  "Connectors": [
+    {
+      "Start": "8046ccd5b1a1400a89b692b2ecca726c",
+      "End": "641aaf0288b24ae2a35a9bdf112eaa95",
+      "Id": "85b7e31047714fcc965213a13d1448ba",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "8046ccd5b1a1400a89b692b2ecca726c",
+      "End": "9dfb937bdf2248358d806610d56e36fc",
+      "Id": "f9baab038017416280d34e07aa69f65e",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "8046ccd5b1a1400a89b692b2ecca726c",
+      "End": "05c9ff6f6955483583193fa8f6d3435a",
+      "Id": "697ae934e32d4cdcadc7acb199562276",
+      "IsHidden": "False"
+    }
+  ],
+  "Dependencies": [],
+  "NodeLibraryDependencies": [
+    {
+      "Name": "MEP Model to host the Spaces.rvt",
+      "ReferenceType": "External",
+      "Nodes": [
+        "aa164c4a34f5473eb1bb5d7b2b3b14e7"
+      ]
+    }
+  ],
+  "Thumbnail": "",
+  "GraphDocumentationURL": null,
+  "ExtensionWorkspaceData": [
+    {
+      "ExtensionGuid": "28992e1d-abb9-417f-8b1b-05e053bee670",
+      "Name": "Properties",
+      "Version": "2.16",
+      "Data": {}
+    },
+    {
+      "ExtensionGuid": "DFBD9CC0-DB40-457A-939E-8C8555555A9D",
+      "Name": "Generative Design",
+      "Version": "3.0",
+      "Data": {}
+    }
+  ],
+  "Author": "",
+  "Linting": {
+    "activeLinter": "None",
+    "activeLinterId": "7b75fb44-43fd-4631-a878-29f4d5d8399a",
+    "warningCount": 0,
+    "errorCount": 0
+  },
+  "Bindings": [],
+  "View": {
+    "Dynamo": {
+      "ScaleFactor": 1.0,
+      "HasRunWithoutCrash": true,
+      "IsVisibleInDynamoLibrary": true,
+      "Version": "2.16.4.10216",
+      "RunType": "Automatic",
+      "RunPeriod": "1000"
+    },
+    "Camera": {
+      "Name": "Background Preview",
+      "EyeX": -17.0,
+      "EyeY": 24.0,
+      "EyeZ": 50.0,
+      "LookX": 12.0,
+      "LookY": -13.0,
+      "LookZ": -58.0,
+      "UpX": 0.0,
+      "UpY": 1.0,
+      "UpZ": 0.0
+    },
+    "ConnectorPins": [],
+    "NodeViews": [
+      {
+        "Name": "ImportInstance.Path",
+        "ShowGeometry": true,
+        "Id": "631f1b96153d4360ab0a70280dc8bbaf",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "X": 564.33333333333337,
+        "Y": 372.33333333333331
+      },
+      {
+        "Name": "Get Family Parameter",
+        "ShowGeometry": true,
+        "Id": "ad889399852445dfac9d5ba5d4fd49e2",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "X": 540.99999999999989,
+        "Y": 218.33333333333329
+      },
+      {
+        "Name": "Document.FilePath",
+        "ShowGeometry": true,
+        "Id": "aa164c4a34f5473eb1bb5d7b2b3b14e7",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "X": 444.33333333333337,
+        "Y": 560.33333333333326
+      },
+      {
+        "Name": "Document.Current",
+        "ShowGeometry": true,
+        "Id": "9e958a4c34b94298a63998305de00089",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "X": 122.27625906505872,
+        "Y": 518.85713622357582
+      },
+      {
+        "Name": "Document.IsCloudPath",
+        "ShowGeometry": true,
+        "Id": "7b1a8b0b1a784aa2a1de270db89a47e9",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "X": 462.59268722902129,
+        "Y": 780.24085671452792
+      },
+      {
+        "Name": "Document.WorksharingPath",
+        "ShowGeometry": true,
+        "Id": "9f03e365efb44081a18fdd92d7ece247",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "X": 454.82881434315129,
+        "Y": 960.966564446721
+      }
+    ],
+    "Annotations": [],
+    "X": 148.6843253506031,
+    "Y": 199.08759374501656,
+    "Zoom": 0.46313981277671717
+  }
+}
